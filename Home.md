@@ -38,6 +38,8 @@ In case of Spring projects we also encourage you to read [Cloud Foundry document
 **Q: How can I use the scoring engine API in my application?**<br />
 In order to start using scoring engine API in your application you need to create an instance of scoring engine service on Marketplace. A prerequisite is ATK model stored on HDFS of which path has to be passed as an additional parameter while creating scoring engine instance in the following way:
 
+![scoring-engine-UI](https://github.com/pprzekwa/FAQs/blob/DPNG-7477/images/se.png)
+
 * key: `TAR_ARCHIVE` 
 * value: `hdfs://path_to_model`
 
